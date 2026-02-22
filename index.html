@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ร่างแนวคิดการดำเนินงานวิจัย: ผลของการสอดแทรกแนวคิดเรื่องปณิธานพระโพธิสัตว์ฯ</title>
+  <style>
+    :root{
+      --bg:#0b1220;
+      --text:#eaf0ff;
+      --muted:#b9c6ea;
+      --accent:#7ee3c2;
+      --accent2:#9db6ff;
+      --line:rgba(255,255,255,.12);
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Thai","Noto Sans",Tahoma,sans-serif;
+      background: linear-gradient(180deg, var(--bg), #060a14 65%, #04060c);
+      color:var(--text);
+      line-height:1.7;
+    }
+    header{
+      padding:40px 18px 22px;
+      border-bottom:1px solid var(--line);
+      background: radial-gradient(1200px 500px at 20% 0%, rgba(126,227,194,.18), transparent 60%),
+                  radial-gradient(900px 400px at 80% 0%, rgba(157,182,255,.16), transparent 55%);
+    }
+    .wrap{max-width:980px;margin:0 auto}
+    h1{
+      font-size: clamp(22px, 3.2vw, 34px);
+      margin:0 0 10px;
+      letter-spacing:.2px;
+    }
+    .sub{color:var(--muted); margin:0; font-size:15px;}
+    .meta{
+      margin-top:14px;
+      display:flex;
+      flex-wrap:wrap;
+      gap:10px 12px;
+      color:var(--muted);
+      font-size: 14px;
+    }
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:6px 10px;
+      border:1px solid var(--line);
+      border-radius:999px;
+      background: rgba(255,255,255,.04);
+    }
+    main{padding:22px 18px 52px}
+    section{
+      background: rgba(255,255,255,.03);
+      border:1px solid var(--line);
+      border-radius:16px;
+      padding:18px 18px 14px;
+      margin:14px 0;
+      box-shadow: 0 10px 30px rgba(0,0,0,.18);
+    }
+    h2{margin:0 0 10px; font-size:20px; color:var(--accent);}
+    h3{margin:16px 0 8px; font-size:16px; color:var(--accent2);}
+    ul{margin:8px 0 14px 20px}
+    li{margin:4px 0}
+    .toc a{color:var(--text);text-decoration:none;border-bottom:1px dashed rgba(234,240,255,.35)}
+    .toc a:hover{border-bottom-color:var(--accent)}
+    .grid{display:grid; grid-template-columns:1fr; gap:12px;}
+    @media (min-width:900px){ .grid{grid-template-columns:1fr 1fr} }
+    .note{
+      color:var(--muted);
+      font-size:14px;
+      border-left:3px solid var(--accent);
+      padding:8px 12px;
+      background: rgba(126,227,194,.08);
+      border-radius:10px;
+      margin:10px 0 0;
+    }
+    .hr{height:1px;background:var(--line);margin:14px 0}
+    footer{padding:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px;}
+    code{
+      font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+      font-size:.95em;
+      background: rgba(255,255,255,.06);
+      padding:2px 6px;
+      border-radius:8px;
+      border:1px solid rgba(255,255,255,.10);
+    }
+    @media print{
+      body{background:#fff;color:#000}
+      header{background:#fff;border-bottom:1px solid #ddd}
+      section{background:#fff;border:1px solid #ddd;box-shadow:none}
+      h2{color:#0a6}
+      h3{color:#06c}
+      .pill{border:1px solid #ddd;background:#fff}
+      .note{background:#f3fbf7;border-left-color:#0a6}
+      .toc a{color:#000;border-bottom:1px dotted #777}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>ร่างแนวคิดการดำเนินงานวิจัย<br/>
+      เรื่อง <span style="color:var(--accent)">ผลของ</span>การสอดแทรกแนวคิดเรื่อง <span style="color:var(--accent2)">ปณิธานพระโพธิสัตว์</span> ในการเรียนการสอน ซึ่งสอนโดยครูอาสาประเภทไม่รับค่าตอบแทน</h1>
+      <p class="sub">โดย นายศศิพันธุ์ หิรัญวงศ์<br/>ปรับปรุงเมื่อ กุมภาพันธ์ 2569</p>
+      <div class="meta">
+        <span class="pill">ประเภทงาน: วิจัยเชิงคุณภาพ (Qualitative Research)</span>
+        <span class="pill">บริบทศึกษา: UVT เต็มเวลา / ไม่เต็มเวลา (หลายพื้นที่)</span>
+        <span class="pill">ประเด็นหลัก: จิตสาธารณะ • อัตลักษณ์ครู • แรงบันดาลใจผู้เรียน</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="toc" id="toc">
+      <h2>สารบัญ (โครงร่าง)</h2>
+      <ul>
+        <li><a href="#title">ชื่อเรื่องและภาพรวม</a></li>
+        <li><a href="#abstract">บทคัดย่อ (ไทย / อังกฤษ)</a></li>
+        <li><a href="#chapter1">บทที่ 1 บทนำ</a></li>
+        <li><a href="#chapter2">บทที่ 2 เอกสารและงานวิจัยที่เกี่ยวข้อง</a></li>
+        <li><a href="#chapter3">บทที่ 3 ระเบียบวิธีวิจัย</a></li>
+        <li><a href="#chapter4">บทที่ 4 ผลการวิจัย (รูปแบบการนำเสนอ)</a></li>
+        <li><a href="#chapter5">บทที่ 5 สรุป อภิปรายผล และข้อเสนอแนะ</a></li>
+      </ul>
+      <p class="note"><strong>หมายเหตุ:</strong> เอกสารฉบับนี้เป็น “ร่างแนวคิด” เพื่อใช้ประกอบการนำเสนอ/ขอคำแนะนำจากอาจารย์ที่ปรึกษา สามารถปรับเพิ่ม-ลดรายละเอียดให้สอดคล้องกับรูปแบบสถาบันได้</p>
+    </section>
+
+    <section id="title">
+      <h2>ชื่อเรื่องและภาพรวม</h2>
+      <h3>ชื่อเรื่อง (ปรับให้ชัดเจนขึ้น)</h3>
+      <p><strong>ผลของการสอดแทรกแนวคิดเรื่อง “ปณิธานพระโพธิสัตว์” ในการจัดการเรียนการสอนของครูอาสาประเภทไม่รับค่าตอบแทน (Unpaid Volunteer Teacher: UVT)</strong></p>
+
+      <h3>แนวคิดสำคัญ</h3>
+      <ul>
+        <li><strong>ปณิธานพระโพธิสัตว์</strong> → อุดมคติการช่วยเหลือผู้อื่นด้วยเมตตา กรุณา และไม่หวังผลตอบแทน</li>
+        <li><strong>UVT</strong> → รูปธรรมของ “การให้” ในระบบการศึกษา (ทั้งในโรงเรียนและโครงการสังคม)</li>
+        <li><strong>ผลของการสอดแทรกแนวคิด</strong> → ผลต่อ (1) ตัวครู UVT (2) ผู้เรียน (3) บรรยากาศ/วัฒนธรรมการเรียนรู้ และ (4) มิติคุณค่าที่ถ่วงดุลพาณิชยนิยมทางการศึกษา</li>
+      </ul>
+
+      <h3>วัตถุประสงค์การวิจัย (ตามที่กำหนด)</h3>
+      <ol>
+        <li>สนับสนุนและส่งเสริมการมีจิตสาธารณะโดยไม่หวังผลตอบแทนตามแนวคิด “ปณิธานพระโพธิสัตว์” ของพระพุทธศาสนานิกายมหายาน</li>
+        <li>เพิ่มจำนวนครูผู้สอนซึ่งเป็น UVT (หรือชื่อเดิมที่เคยเรียกว่า “ครูจิตอาสา”)</li>
+        <li>สร้างแรงบันดาลใจให้นักเรียนเป็น UVT ต่อไปในอนาคต หากโอกาสอำนวย</li>
+        <li>เป็นส่วนหนึ่งในการถ่วงดุลกระแสทุนนิยมและพาณิชยนิยมที่มีต่อวงการศึกษาของโลก (ใช้ถ้อยคำเชิงวิชาการ)</li>
+        <li>นำพระราชปณิธานของสมเด็จพระมหิตลาธิเบศร อดุลยเดชวิกรม พระบรมราชชนก ซึ่งสอดคล้องกับแนวคิด “ปณิธานพระโพธิสัตว์” มาประยุกต์ใช้ในการสอดแทรกแนวคิด</li>
+        <li>ขยายความและบทบาทของแนวคิด “พระโพธิสัตว์ปราบมาร” เพื่อนำมาใช้เป็นกรอบความหมาย/สัญลักษณ์ในการเรียนการสอน</li>
+      </ol>
+    </section>
+
+    <section id="abstract">
+      <h2>บทคัดย่อ (ไทย / อังกฤษ)</h2>
+
+      <h3>บทคัดย่อ (ภาษาไทย)</h3>
+      <p>
+        งานวิจัยเชิงคุณภาพนี้มุ่งศึกษาผลของการสอดแทรกแนวคิด “ปณิธานพระโพธิสัตว์” ในการจัดการเรียนการสอนของครูอาสาประเภทไม่รับค่าตอบแทน (Unpaid Volunteer Teacher: UVT)
+        โดยเน้นการส่งเสริมจิตสาธารณะ การเสียสละ และการทำงานเพื่อประโยชน์ส่วนรวมโดยไม่หวังผลตอบแทน
+        กลุ่มผู้ให้ข้อมูลประกอบด้วย UVT ทั้งแบบเต็มเวลาและไม่เต็มเวลาในบริบทหลากหลาย เช่น โรงเรียนพระปริยัติธรรมแผนกสามัญศึกษา
+        โครงการในชุมชนแออัด พื้นที่สูง กลุ่มเด็กด้อยโอกาส เด็กพิการ และเรือนจำ/ทัณฑสถาน
+        เก็บข้อมูลด้วยการสัมภาษณ์เชิงลึก การสังเกตแบบมีส่วนร่วม และการวิเคราะห์เอกสารการจัดการเรียนรู้
+        วิเคราะห์ข้อมูลด้วยการวิเคราะห์เชิงสาระ/เชิงประเด็น (Thematic Analysis) และการตีความเชิงบริบท
+        ผลการศึกษาคาดว่าจะสะท้อนให้เห็นผลของการสอดแทรกแนวคิดดังกล่าวต่ออัตลักษณ์ครู UVT
+        ต่อแรงบันดาลใจและจิตสาธารณะของผู้เรียน และต่อวัฒนธรรมการเรียนรู้ที่ให้คุณค่ากับการ “ให้” และการรับผิดชอบต่อสังคม
+        ซึ่งอาจเป็นแนวทางหนึ่งในการเสริมมิติคุณค่าทางจริยธรรมเพื่อถ่วงดุลแนวโน้มพาณิชยนิยมในระบบการศึกษาสมัยใหม่
+      </p>
+
+      <div class="hr"></div>
+
+      <h3>Abstract (English)</h3>
+      <p>
+        This qualitative study explores the effects of integrating the “Bodhisattva Vow” concept into teaching practices conducted by Unpaid Volunteer Teachers (UVTs).
+        The research focuses on promoting public-mindedness, selfless service, and educational engagement beyond material compensation.
+        Key informants include full-time and part-time UVTs working across diverse contexts such as Buddhist monastic schools, urban slum communities, highland areas,
+        underprivileged groups, children with disabilities, and correctional institutions.
+        Data will be collected through in-depth interviews, participant observation, and document analysis of instructional materials.
+        The analysis employs thematic and interpretive approaches to identify patterns of meaning and contextual influences.
+        The findings are expected to demonstrate how the integrated Bodhisattva ideal affects UVT identity, students’ inspiration and civic consciousness,
+        and classroom culture that values giving and social responsibility—offering an ethical counterbalance to commercial pressures in contemporary education.
+      </p>
+    </section>
+
+    <section id="chapter1">
+      <h2>บทที่ 1 บทนำ</h2>
+      <div class="grid">
+        <div>
+          <h3>1.1 ความเป็นมาและความสำคัญของปัญหา</h3>
+          <ul>
+            <li>แนวโน้มพาณิชยนิยม/ทุนนิยมในระบบการศึกษา และผลต่อบทบาทครู-ผู้เรียน</li>
+            <li>UVT ในฐานะพลังทางสังคมและการศึกษา: เติมเต็มช่องว่างโอกาสการเรียนรู้</li>
+            <li>แนวคิด “ปณิธานพระโพธิสัตว์” เป็นฐานคุณค่าของการให้โดยไม่หวังผลตอบแทน</li>
+            <li>ความจำเป็นในการศึกษาผลของการสอดแทรกแนวคิดดังกล่าวในชั้นเรียนจริง</li>
+          </ul>
+        </div>
+        <div>
+          <h3>1.2 คำถามวิจัย (ตัวอย่าง)</h3>
+          <ul>
+            <li>การสอดแทรกแนวคิดปณิธานพระโพธิสัตว์ดำเนินการอย่างไรในกิจกรรมการเรียนรู้ของ UVT?</li>
+            <li>ผลของการสอดแทรกแนวคิดดังกล่าวต่ออัตลักษณ์/แรงยึดโยงของครู UVT เป็นอย่างไร?</li>
+            <li>ผู้เรียนรับรู้และเปลี่ยนแปลงด้านจิตสาธารณะ/แรงบันดาลใจอย่างไร?</li>
+            <li>เงื่อนไขที่เอื้อ/อุปสรรคต่อการสอดแทรกแนวคิดและผลลัพธ์ที่เกิดขึ้นคืออะไร?</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3>1.3 วัตถุประสงค์การวิจัย</h3>
+      <p>ใช้วัตถุประสงค์ทั้ง 6 ข้อ (ตามหัวข้อ “ชื่อเรื่องและภาพรวม”) และเชื่อมโยงกับคำว่า <strong>“ผลของ”</strong> โดยชี้ให้เห็นผลต่อครู ผู้เรียน และวัฒนธรรมการเรียนรู้</p>
+
+      <h3>1.4 ขอบเขตการวิจัย</h3>
+      <ul>
+        <li><strong>กลุ่มผู้ให้ข้อมูล:</strong> UVT เต็มเวลา/ไม่เต็มเวลา และ (หากเหมาะสม) ผู้เรียน/ผู้ประสานงานโครงการ</li>
+        <li><strong>บริบทศึกษา:</strong> โรงเรียนพระปริยัติธรรมฯ, ชุมชนแออัด, พื้นที่สูง, กลุ่มเด็กด้อยโอกาส/พิการ, เรือนจำ</li>
+        <li><strong>มิติของ “ผล” ที่ศึกษา:</strong> ความหมาย-ทัศนคติ-พฤติกรรมจิตสาธารณะ, อัตลักษณ์ครู, แรงบันดาลใจผู้เรียน, บรรยากาศห้องเรียน</li>
+      </ul>
+
+      <h3>1.5 นิยามศัพท์เฉพาะ</h3>
+      <ul>
+        <li><strong>UVT:</strong> ครูอาสาที่สอนโดยไม่รับค่าตอบแทน ทั้งเต็มเวลาและไม่เต็มเวลา</li>
+        <li><strong>การสอดแทรกแนวคิด:</strong> การออกแบบกิจกรรม/ภาษา/แบบอย่าง/สะท้อนคิด เพื่อให้ผู้เรียนรับรู้และซึมซับคุณค่าบางประการ</li>
+        <li><strong>ผลของการสอดแทรกแนวคิด:</strong> การเปลี่ยนแปลงที่รับรู้ได้ผ่านคำบอกเล่า การสังเกต และหลักฐานเชิงคุณภาพอื่น ๆ</li>
+      </ul>
+
+      <h3>1.6 ประโยชน์ที่คาดว่าจะได้รับ</h3>
+      <ul>
+        <li>ข้อเสนอเชิงนโยบาย/แนวทางสนับสนุน UVT ให้ยั่งยืน</li>
+        <li>แนวทางการสอดแทรกคุณค่าจิตสาธารณะในชั้นเรียน</li>
+        <li>ต้นแบบกิจกรรม/กรณีศึกษาเพื่อขยายผล</li>
+      </ul>
+    </section>
+
+    <section id="chapter2">
+      <h2>บทที่ 2 เอกสารและงานวิจัยที่เกี่ยวข้อง</h2>
+      <h3>2.1 แนวคิด “ปณิธานพระโพธิสัตว์” ในพุทธมหายาน</h3>
+      <ul>
+        <li>ความหมายและสาระสำคัญ (เมตตา กรุณา การช่วยผู้อื่น)</li>
+        <li>มิติการปฏิบัติในชีวิตประจำวัน และการแปลสู่บริบทการศึกษา</li>
+      </ul>
+
+      <h3>2.2 แนวคิด “พระโพธิสัตว์ปราบมาร” ในเชิงสัญลักษณ์ต่อการเรียนรู้</h3>
+      <ul>
+        <li>“มาร” ในความหมายเชิงจริยธรรม/จิตวิทยา (เช่น ความโลภ ความท้อ ความเห็นแก่ตัว)</li>
+        <li>การแปลเป็นกิจกรรม: การตระหนักรู้ตนเอง การสะท้อนคิด การฝึกวินัย/ความเพียร</li>
+      </ul>
+
+      <h3>2.3 แนวคิดจิตสาธารณะและการศึกษาเพื่อคุณธรรม</h3>
+      <ul>
+        <li>จิตสาธารณะ (Public-mindedness / Civic consciousness)</li>
+        <li>การเรียนรู้เชิงคุณค่า (Values education) และการเรียนรู้โดยแบบอย่าง (Role modeling)</li>
+      </ul>
+
+      <h3>2.4 แนวคิดครูอาสาและการศึกษาเพื่อสังคม</h3>
+      <ul>
+        <li>อัตลักษณ์ครู (Teacher identity) และแรงจูงใจการสอนแบบอาสา</li>
+        <li>การทำงานในพื้นที่เปราะบาง: ข้อจำกัดและปัจจัยเอื้อ</li>
+      </ul>
+
+      <h3>2.5 แนวคิดถ่วงดุลพาณิชยนิยมทางการศึกษา</h3>
+      <ul>
+        <li>แนวโน้มเชิงระบบที่เน้น “ประสิทธิภาพ-การแข่งขัน-ผลตอบแทน”</li>
+        <li>บทบาทของการศึกษาเชิงคุณธรรมในการเสริมมิติความเป็นมนุษย์และสาธารณะ</li>
+      </ul>
+
+      <h3>2.6 กรอบแนวคิดการวิจัย (Conceptual Framework)</h3>
+      <ul>
+        <li>การสอดแทรกแนวคิดปณิธานพระโพธิสัตว์ (กระบวนการ/กิจกรรม/แบบอย่าง)</li>
+        <li>→ ผลต่อ UVT (อัตลักษณ์ แรงยึดโยง ความหมายของการเป็นครู)</li>
+        <li>→ ผลต่อผู้เรียน (แรงบันดาลใจ จิตสาธารณะ พฤติกรรมช่วยเหลือผู้อื่น)</li>
+        <li>→ เงื่อนไขบริบท (พื้นที่ กลุ่มผู้เรียน ทรัพยากร ผู้สนับสนุน)</li>
+      </ul>
+    </section>
+
+    <section id="chapter3">
+      <h2>บทที่ 3 ระเบียบวิธีวิจัย</h2>
+
+      <h3>3.1 รูปแบบการวิจัย</h3>
+      <p>วิจัยเชิงคุณภาพ (Qualitative Research) อาจใช้แนวทางผสม <code>Case Study</code> (หลายกรณี/หลายพื้นที่) ร่วมกับ <code>Phenomenology</code> (ประสบการณ์ภายในของ UVT)</p>
+
+      <h3>3.2 ผู้ให้ข้อมูลหลัก (Key Informants)</h3>
+      <ul>
+        <li>UVT เต็มเวลา: ประมาณ 5–8 คน</li>
+        <li>UVT ไม่เต็มเวลา: ประมาณ 5–8 คน</li>
+        <li>ผู้เรียน/ผู้เกี่ยวข้อง (ตามความเหมาะสม): 6–12 คน</li>
+      </ul>
+      <p class="note">จำนวนสามารถปรับตามหลัก “ความอิ่มตัวของข้อมูล (Data Saturation)”</p>
+
+      <h3>3.3 เครื่องมือวิจัย</h3>
+      <ul>
+        <li>แนวคำถามสัมภาษณ์เชิงลึก (Semi-structured Interview Guide)</li>
+        <li>แบบบันทึกการสังเกต (Observation Protocol)</li>
+        <li>แบบบันทึกสะท้อนคิด/เอกสารการสอน (Reflection &amp; Document Analysis)</li>
+      </ul>
+
+      <h3>3.4 การเก็บรวบรวมข้อมูล</h3>
+      <ul>
+        <li>สัมภาษณ์ 60–90 นาที/ราย พร้อมบันทึกเสียงและถอดความ</li>
+        <li>สังเกตกิจกรรมการสอน (อย่างน้อย 1–2 ครั้ง/กรณีศึกษา)</li>
+        <li>รวบรวมเอกสาร: แผนการสอน ใบงาน บันทึกสะท้อนคิด รูป/สื่อการสอน (เท่าที่อนุญาต)</li>
+      </ul>
+
+      <h3>3.5 การวิเคราะห์ข้อมูล</h3>
+      <ul>
+        <li>การถอดความและทำ Coding</li>
+        <li>จัดกลุ่มรหัส → หมวดหมู่ → ประเด็น (Themes)</li>
+        <li>อธิบาย “ผลของการสอดแทรกแนวคิด” ผ่านหลักฐานเชิงคุณภาพ (คำพูด การสังเกต เอกสาร)</li>
+      </ul>
+
+      <h3>3.6 การตรวจสอบความน่าเชื่อถือของข้อมูล</h3>
+      <ul>
+        <li>Triangulation (ข้อมูลหลายแหล่ง/หลายวิธี)</li>
+        <li>Member Checking (ให้ผู้ให้ข้อมูลตรวจสอบความหมายโดยรวม)</li>
+        <li>Thick Description (บรรยายบริบทอย่างละเอียดพอให้ผู้อ่านเข้าใจและเทียบเคียงได้)</li>
+      </ul>
+
+      <h3>3.7 จริยธรรมการวิจัย</h3>
+      <ul>
+        <li>ขอความยินยอมอย่างรู้จริง (Informed consent)</li>
+        <li>ปกปิดชื่อและข้อมูลระบุตัวตน</li>
+        <li>คำนึงถึงความปลอดภัยและศักดิ์ศรีของผู้ให้ข้อมูล โดยเฉพาะพื้นที่เปราะบาง (เด็ก/ผู้ต้องขัง/ผู้พิการ)</li>
+      </ul>
+    </section>
+
+    <section id="chapter4">
+      <h2>บทที่ 4 ผลการวิจัย (รูปแบบการนำเสนอ)</h2>
+      <p>บทนี้จะนำเสนอ “ผลของการสอดแทรกแนวคิดปณิธานพระโพธิสัตว์” ในรูปแบบ Themes พร้อมคำอ้างอิงเชิงคุณภาพ (คำพูด/เหตุการณ์/หลักฐานจากเอกสาร)</p>
+
+      <h3>ตัวอย่างหัวข้อผลการวิจัย (Themes ที่คาดว่าจะพบ)</h3>
+      <ul>
+        <li><strong>Theme 1:</strong> ผลต่ออัตลักษณ์ครู UVT — “การสอนคือการให้” และความหมายของการเป็นครู</li>
+        <li><strong>Theme 2:</strong> ผลต่อผู้เรียน — แรงบันดาลใจและการมองอนาคตแบบ “อยากเป็นผู้ให้”</li>
+        <li><strong>Theme 3:</strong> ผลต่อวัฒนธรรมห้องเรียน — บรรยากาศเมตตา เคารพกัน และช่วยเหลือกัน</li>
+        <li><strong>Theme 4:</strong> “พระโพธิสัตว์ปราบมาร” ในชั้นเรียน — การเอาชนะความท้อ/ความโลภ/ความเห็นแก่ตัว</li>
+        <li><strong>Theme 5:</strong> เงื่อนไขเอื้อและอุปสรรค — เวลา ทรัพยากร ความคาดหวังของผู้เกี่ยวข้อง และแรงกดดันเชิงระบบ</li>
+      </ul>
+      <p class="note"><strong>แนวทางการเขียน:</strong> ให้แต่ละ Theme มี (1) คำอธิบาย (2) หลักฐานคำพูด (3) ตัวอย่างเหตุการณ์ (4) เชื่อมกับกรอบแนวคิด “ผลของ”</p>
+    </section>
+
+    <section id="chapter5">
+      <h2>บทที่ 5 สรุป อภิปรายผล และข้อเสนอแนะ</h2>
+
+      <h3>5.1 สรุปผลการวิจัย</h3>
+      <ul>
+        <li>สรุปตามวัตถุประสงค์ทั้ง 6 ข้อ โดยระบุ “ผล” ที่ปรากฏต่อครู/ผู้เรียน/ห้องเรียน</li>
+        <li>สรุปแบบภาพรวม: กลไกการสอดแทรก → เงื่อนไข → ผลลัพธ์</li>
+      </ul>
+
+      <h3>5.2 อภิปรายผล</h3>
+      <ul>
+        <li>อภิปรายเชื่อมโยงกับแนวคิดปณิธานพระโพธิสัตว์ และแนวคิดจิตสาธารณะ/อัตลักษณ์ครู</li>
+        <li>อภิปรายความสอดคล้อง/แตกต่างจากงานวิจัยที่เกี่ยวข้อง</li>
+        <li>อภิปรายข้อค้นพบเชิงบริบทไทย (พื้นที่เปราะบาง/ความเหลื่อมล้ำ/ข้อจำกัดทรัพยากร)</li>
+      </ul>
+
+      <h3>5.3 ข้อเสนอแนะ</h3>
+      <h3 style="margin-top:8px">5.3.1 ข้อเสนอแนะเชิงนโยบาย/ระบบ</h3>
+      <ul>
+        <li>แนวทางสนับสนุน UVT อย่างเหมาะสม (เช่น ระบบพี่เลี้ยง, สื่อการสอน, การรับรองผลงานเชิงสังคม)</li>
+        <li>แนวทางสร้างเครือข่าย UVT ระหว่างโรงเรียน/โครงการ</li>
+      </ul>
+
+      <h3>5.3.2 ข้อเสนอแนะเชิงปฏิบัติการสอน</h3>
+      <ul>
+        <li>ตัวอย่างแนวทางสอดแทรกคุณค่า: การสะท้อนคิดรายสัปดาห์, กิจกรรมช่วยเหลือสังคม, แบบอย่างจากครู</li>
+        <li>การใช้ “พระโพธิสัตว์ปราบมาร” เป็นกรอบการตั้งคำถามเชิงคุณธรรมในบทเรียน</li>
+      </ul>
+
+      <h3>5.3.3 ข้อเสนอแนะเพื่อการวิจัยต่อไป</h3>
+      <ul>
+        <li>ต่อยอดเป็น Mixed Methods: สร้างแบบวัดจิตสาธารณะจาก Themes แล้วทดสอบเชิงปริมาณ</li>
+        <li>ศึกษาเปรียบเทียบ UVT กับครูประจำในบริบทเดียวกัน</li>
+        <li>ศึกษาผลระยะยาวต่อผู้เรียน (ติดตามหลังจบโครงการ)</li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="wrap">
+    <div>เอกสาร: <strong>ร่างแนวคิดการดำเนินงานวิจัย</strong> • เวอร์ชันปรับปรุง: กุมภาพันธ์ 2569</div>
+    <div>คำแนะนำ: สามารถคัดลอกเนื้อหาไปจัดรูปแบบตามคู่มือวิทยานิพนธ์/รายงานวิจัยของสถาบันได้โดยตรง</div>
+  </footer>
+</body>
+</html>
